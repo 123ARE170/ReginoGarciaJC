@@ -9,6 +9,20 @@ class SinglyLinkList:
         self.head = None
         self.tail= None
         self.size = 0
+    #busqueda de datos en la lista 
+    def search(sefl, data): 
+        for value in self.head.iter(): 
+            if value.lower() = data.lower(): 
+                return value 
+        return None
+
+    # busqueda de datos en la lista
+    def search(self, data):
+        for value in self.head.iter(): 
+            if value == data: 
+                return value 
+            return None 
+        
     # metodo de inserción de nodo en la lista 
     def append(self, data):
         # Creo el nodo cada q se insertA un dato
@@ -94,6 +108,17 @@ def main():
     my_list.append_at_location("salt", 2)
 
     my_list.print_list()
+    #probando la funcion  de busqueda 
+    data_to_search = ["salt", "pepper", "sigar"]
+    for data in data_to_search: 
+        foud_value = my_list.search(data)
+        if foud_value:
+            print(f"SE ENCONTRO. DIOS MIO ":{found_value}) 
+        else: 
+            print(f"No encontrado, DIOS MIO": {data})
+
+
+
 
 
 # Evaluo el valor de __name__
